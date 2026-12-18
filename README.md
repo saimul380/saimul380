@@ -7,7 +7,7 @@ I'm a Computer Science and Engineering graduate from **International Islamic Uni
 
 I have worked with programming, machine learning, LLM-based applications, computer networks, and cybersecurity fundamentals. I'm interested in applying these technologies to practical problems and continuing to develop my skills across the broader field of IT.
 
-- 🎓 **BSc in Computer Science & Engineering** — IIUC
+- 🎓 **BSc in Computer Science & Engineering** — [International Islamic University Chittagong (IIUC)](https://www.iiuc.ac.bd/)
 - 👨‍🏫 **Undergraduate Teaching Assistant** — Department of CSE, IIUC
 - 📄 **Published two IEEE conference papers**
 - 🔬 Undergraduate research in deep learning and medical image analysis
