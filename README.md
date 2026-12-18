@@ -1,22 +1,21 @@
-# Hi, I'm Md. Saimul Hoque Sawon
+# Hi, I'm Md. Saimul Hoque Sawon 👋
 
 ### Computer Science & Engineering Graduate \| AI Applications \| Networking \| Cybersecurity
 
 I'm a Computer Science and Engineering graduate from **International
-Islamic University Chittagong (IIUC)** with a strong academic foundation
-in core computer science concepts and an interest in building practical
-software solutions.
+Islamic University Chittagong (IIUC)**. My background includes academic
+research, technical projects, and teaching as an Undergraduate Teaching
+Assistant.
 
-My experience includes academic research, technical projects, and
-teaching as an Undergraduate Teaching Assistant. I have worked with
-Python, machine learning, LLM-based applications, computer networks, and
-cybersecurity fundamentals. I'm also interested in exploring how
-emerging technologies can be applied to real-world problems.
+I have worked with programming, machine learning, LLM-based
+applications, computer networks, and cybersecurity fundamentals. I'm
+interested in applying these technologies to practical problems and
+continuing to develop my skills across the broader field of IT.
 
 -   🎓 **BSc in Computer Science & Engineering** --- IIUC
 -   👨‍🏫 **Undergraduate Teaching Assistant** --- Department of CSE, IIUC
 -   📄 **Published two IEEE conference papers**
--   🔬 Research experience in machine learning and medical image
+-   🔬 Undergraduate research in deep learning and medical image
     analysis
 -   🌱 Interested in IT, Cybersecurity, Machine Learning, Computer Vision, AI applications, and emerging
     technologies
@@ -25,32 +24,84 @@ emerging technologies can be applied to real-world problems.
 
 ## 🛠️ Technical Skills
 
-**Programming Languages**
+### Programming Languages
 
-Python · C · C++ · C#
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=python,c,cpp,cs" alt="Python, C, C++, C sharp" />`{=html}
+```{=html}
+</p>
+```
+### AI, Machine Learning & LLM Applications
 
-**AI, Machine Learning & LLM Applications**
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=fastapi,pytorch,tensorflow" alt="FastAPI, PyTorch, TensorFlow" />`{=html}
+`<br/>`{=html}
+`<img src="https://img.shields.io/badge/Machine%20Learning-222222?style=for-the-badge" alt="Machine Learning" />`{=html}
+`<img src="https://img.shields.io/badge/Deep%20Learning-222222?style=for-the-badge" alt="Deep Learning" />`{=html}
+`<img src="https://img.shields.io/badge/Explainable%20AI-222222?style=for-the-badge" alt="Explainable AI" />`{=html}
+`<img src="https://img.shields.io/badge/RAG-222222?style=for-the-badge" alt="RAG" />`{=html}
+`<img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" alt="LangChain" />`{=html}
+`<img src="https://img.shields.io/badge/LangGraph-222222?style=for-the-badge" alt="LangGraph" />`{=html}
+`<img src="https://img.shields.io/badge/Qdrant-DC244C?style=for-the-badge" alt="Qdrant" />`{=html}
+`<img src="https://img.shields.io/badge/LangSmith-222222?style=for-the-badge" alt="LangSmith" />`{=html}
+`<img src="https://img.shields.io/badge/Gemini-4285F4?style=for-the-badge&logo=google-gemini&logoColor=white" alt="Gemini" />`{=html}
+`<img src="https://img.shields.io/badge/Groq-222222?style=for-the-badge" alt="Groq" />`{=html}
+```{=html}
+</p>
+```
+### Networking & Cybersecurity
 
-Machine Learning · Deep Learning · Explainable AI (XAI) · RAG ·
-LangChain · LangGraph · Qdrant · FastAPI · LangSmith
-
-**Networking & Cybersecurity**
-
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=linux" alt="Linux" />`{=html}
+`<br/>`{=html}
+`<img src="https://img.shields.io/badge/Kali%20Linux-557C94?style=for-the-badge&logo=kalilinux&logoColor=white" alt="Kali Linux" />`{=html}
+`<img src="https://img.shields.io/badge/Wireshark-1679A7?style=for-the-badge&logo=wireshark&logoColor=white" alt="Wireshark" />`{=html}
+`<img src="https://img.shields.io/badge/Cisco%20Packet%20Tracer-1BA0D7?style=for-the-badge&logo=cisco&logoColor=white" alt="Cisco Packet Tracer" />`{=html}
+`<img src="https://img.shields.io/badge/TCP%2FIP-222222?style=for-the-badge" alt="TCP/IP" />`{=html}
+`<img src="https://img.shields.io/badge/VLAN%20%26%20Routing-222222?style=for-the-badge" alt="VLAN and Routing" />`{=html}
+`<img src="https://img.shields.io/badge/Network%20Security-222222?style=for-the-badge" alt="Network Security" />`{=html}
+```{=html}
+</p>
+```
 Computer Networks · TCP/IP · VLANs · Inter-VLAN Routing · OSPF · RIP ·
 Subnetting · DHCP · NAT · Wireless Networking · Network Troubleshooting
 · Cybersecurity Fundamentals · Cryptography
 
-**Tools & Technologies**
+### Databases
 
-Kali Linux · Wireshark · Cisco Packet Tracer · Git · GitHub
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=mysql,sqlite" alt="MySQL and SQLite" />`{=html}
+`<br/>`{=html}
+`<img src="https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="Microsoft SQL Server" />`{=html}
+```{=html}
+</p>
+```
+### Web Technologies
 
-**Databases**
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=react,html,css" alt="React, HTML, CSS" />`{=html}
+```{=html}
+</p>
+```
+### Development Tools
 
-Microsoft SQL Server · MySQL · SQLite
-
-**Web Technologies**
-
-React · HTML · CSS
+```{=html}
+<p>
+```
+`<img src="https://skillicons.dev/icons?i=git,github" alt="Git and GitHub" />`{=html}
+```{=html}
+</p>
+```
 
 ------------------------------------------------------------------------
 
@@ -81,7 +132,7 @@ Built a Python-based CPU scheduling simulator using multithreading. It
 demonstrates FCFS, SJF, Priority, and Round Robin scheduling algorithms
 with Gantt chart visualization.
 
-**Technologies:** Python, Multithreading, CPU Scheduling, Matplotlib
+**Technologies:** Python, Multithreading, CPU Scheduling, Gantt Charts
 
 ------------------------------------------------------------------------
 
