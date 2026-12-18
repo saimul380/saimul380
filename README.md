@@ -137,7 +137,7 @@ Assisted faculty in laboratory sessions for Computer Security, Machine Learning 
 ## 🤝 Connect With Me
 
 - **GitHub:** [github.com/saimul380](https://github.com/saimul380)
-- **Email:** [mdsaimulhoquesawon@gmail.com](mailto:mdsaimulhoquesawon@gmail.com)
+- **Email:** [saimulhoquesawon@gmail.com](mailto:mdsaimulhoquesawon@gmail.com)
 
 ---
 
