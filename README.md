@@ -1,6 +1,6 @@
 # Hi! I'm Md. Saimul Hoque Sawon
  
-**Computer Science & Engineering graduate** · AI/LLM applications · Computer networks and security
+**Computer Science & Engineering Graduate**
  
 <p>
   <a href="https://www.linkedin.com/in/md-saimul-hoque-sawon-866146345/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
