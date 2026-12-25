@@ -5,17 +5,35 @@
 <p>
   <a href="https://www.linkedin.com/in/md-saimul-hoque-sawon-866146345/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:saimulhoquesawon@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-</p>
- 
-BSc in CSE from [International Islamic University Chittagong (IIUC)](https://www.iiuc.ac.bd/), Bangladesh. I work on machine learning, LLM-based applications, and networking, and I teach lab sessions as an Undergraduate Teaching Assistant. I have co-authored two IEEE conference papers and completed an undergraduate thesis on efficient deep learning for medical imaging.
+</p> 
  
 | | |
 |---|---|
-| Education | BSc in Computer Science and Engineering, IIUC (2022 to 2026), CGPA 3.76/4.00 |
+| Education | BSc in Computer Science and Engineering, [International Islamic University Chittagong (IIUC)](https://www.iiuc.ac.bd/)|
 | Experience | Undergraduate Teaching Assistant, Department of CSE, IIUC (since February 2026) |
 | Research | 2 IEEE conference papers and an undergraduate thesis |
 | Focus areas | Machine learning, LLM applications (RAG), computer networks, cybersecurity fundamentals |
 | Languages | Bengali (native), English (B2) |
+ 
+---
+ 
+## Featured Projects
+ 
+### [ScholarPath: AI-Powered MSc Study Abroad Advisor](https://github.com/saimul380/Scholarpath)
+A conversational advisor that helps students explore master's programmes, compare scholarships, and check admission requirements, with answers grounded in indexed source documents.
+ 
+**Stack:** Python, FastAPI, React, LangGraph, Qdrant (RAG), Gemini
+ 
+### [SOHO Network Design and Implementation](https://github.com/saimul380/SOHO-Network)
+A simulated Small Office/Home Office network in Cisco Packet Tracer with VLANs, inter-VLAN routing, DHCP, and wireless connectivity.
+ 
+**Stack:** Cisco Packet Tracer, VLANs, DHCP
+ 
+### [TaskSched: Multithreaded OS Scheduling Simulator](https://github.com/saimul380/TaskSched)
+A Python simulator of FCFS, SJF, Priority, and Round Robin scheduling with real-time Gantt chart visualization.
+ 
+**Stack:** Python, multithreading
+ 
  
 ---
  
@@ -111,45 +129,3 @@ BSc in CSE from [International Islamic University Chittagong (IIUC)](https://www
 </p>
  
 ---
- 
-## Featured Projects
- 
-### [ScholarPath: AI-Powered MSc Study Abroad Advisor](https://github.com/saimul380/Scholarpath)
-A conversational advisor that helps students explore master's programmes, compare scholarships, and check admission requirements, with answers grounded in indexed source documents.
- 
-**Stack:** Python, FastAPI, React, LangGraph, Qdrant (RAG), Gemini
- 
-### [SOHO Network Design and Implementation](https://github.com/saimul380/SOHO-Network)
-A simulated Small Office/Home Office network in Cisco Packet Tracer with VLANs, inter-VLAN routing, DHCP, and wireless connectivity.
- 
-**Stack:** Cisco Packet Tracer, VLANs, DHCP
- 
-### [TaskSched: Multithreaded OS Scheduling Simulator](https://github.com/saimul380/TaskSched)
-A Python simulator of FCFS, SJF, Priority, and Round Robin scheduling with real-time Gantt chart visualization.
- 
-**Stack:** Python, multithreading
- 
----
- 
-## Research
- 
-**Undergraduate Thesis:** A Lightweight CNN-Based Knowledge Distillation Framework Using a Multi-Teacher Ensemble for Five-Class Diabetic Retinopathy Detection and Edge Deployment
- 
-**Publications**
- 
-1. **A Comparative Analysis of Machine Learning Algorithms for Spam Email Classification with Explainable AI Insights**
-   2025 8th International Conference on New Media Studies (CONMEDIA), IEEE
-   [DOI: 10.1109/CONMEDIA67140.2025.11290619](https://doi.org/10.1109/CONMEDIA67140.2025.11290619)
- 
-2. **Neuroadaptive Intelligence: A Biologically-Inspired, Self-Repairing Neural Layer with Adaptive Learning for Molecular Graph Classification**
-   2025 International Conference on Quantum Photonics, Artificial Intelligence, and Networking (QPAIN), IEEE
-   [DOI: 10.1109/QPAIN66474.2025.11171860](https://doi.org/10.1109/QPAIN66474.2025.11171860)
- 
----
- 
-## Experience
- 
-**Undergraduate Teaching Assistant**, Department of Computer Science and Engineering, IIUC
-February 2026 to present
- 
-Assisted faculty in laboratory sessions for Computer Security, Machine Learning and Data Mining, and Numerical Methods. Explained technical concepts and supported students with academic projects and research.
