@@ -9,10 +9,10 @@
  
 | | |
 |---|---|
-| Education | BSc in Computer Science and Engineering, [International Islamic University Chittagong (IIUC)](https://www.iiuc.ac.bd/)|
+| Education | BSc in Computer Science and Engineering, [International Islamic University Chittagong (IIUC)](https://www.iiuc.ac.bd/) |
 | Experience | Undergraduate Teaching Assistant, Department of CSE, IIUC (since February 2026) |
 | Research | 2 IEEE conference papers and an undergraduate thesis |
-| Focus areas | Machine learning, LLM applications, computer networks, cybersecurity fundamentals |
+| Focus areas | Machine learning, LLM applications, Computer Networks, Cybersecurity |
 | Languages | Bengali (native), English (B2) |
  
 ---
